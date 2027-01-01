@@ -1,5 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T07:35:03Z",
-  "apps": []
+  "updated_at": "2027-01-01T08:13:30Z",
+  "apps": [
+    {
+      "package": "com.sxm.kern.starkeys",
+      "status": "active",
+      "name": "星键",
+      "author": "KernGameStudio"
+    }
+  ]
 }
