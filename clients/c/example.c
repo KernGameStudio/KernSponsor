@@ -1,17 +1,19 @@
-#include "whitelist.h"
+#include "allowlist.h"
 #include <curl/curl.h>
 #include <stdio.h>
 
 int main(void) {
     if (curl_global_init(CURL_GLOBAL_DEFAULT) != CURLE_OK) return 1;
-    KernWhitelist list = {0};
+    KernAllowlist list = {0};
     int failed = kern_fetch(&list);
     if (failed) {
-        fprintf(stderr, "Whitelist unavailable\n");
+        fprintf(stderr, "Allowlist unavailable\n");
     } else {
-        printf("%zu entries\n", list.count);
+        printf("%s, %zu entries\n", list.updated_at, list.count);
         for (size_t i = 0; i < list.count; ++i)
-            printf("%s\t%s\n", list.items[i].package, list.items[i].creator);
+            printf("%s\t%s\n", list.apps[i].package,
+                   list.apps[i].status == KERN_ACTIVE ? "active" : "revoked");
+        printf("Paid example eligible: %d\n", kern_allows_submission(&list, "com.example.game1", true));
     }
     kern_free(&list);
     curl_global_cleanup();
