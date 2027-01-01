@@ -1,7 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T11:13:12Z",
+  "updated_at": "2027-01-01T11:17:49Z",
   "apps": [
+    {
+      "package": "com.sxm.kern.skybound",
+      "status": "active",
+      "name": "云际航线",
+      "author": "蜃晞芒"
+    },
     {
       "package": "com.sxm.kern.starkeys",
       "status": "active",
