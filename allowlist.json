@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T11:17:49Z",
+  "updated_at": "2027-01-01T11:22:53Z",
   "apps": [
     {
       "package": "com.sxm.kern.skybound",
@@ -13,6 +13,12 @@
       "status": "active",
       "name": "星键",
       "author": "KernGameStudio"
+    },
+    {
+      "package": "moe.orpu.neomusic",
+      "status": "active",
+      "name": "neomusic",
+      "author": "neomusic"
     }
   ]
 }
