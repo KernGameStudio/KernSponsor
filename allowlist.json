@@ -1,7 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T14:53:05Z",
+  "updated_at": "2027-01-01T15:15:28Z",
   "apps": [
+    {
+      "package": "com.gdqs.alien",
+      "status": "active",
+      "author": "Roya"
+    },
     {
       "package": "com.sxm.kern.dive",
       "status": "active",
