@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:23:28Z",
+  "updated_at": "2027-01-01T13:12:55Z",
   "apps": [
+    {
+      "package": "com.sxm.kern.dive",
+      "status": "active"
+    },
     {
       "package": "com.sxm.kern.skybound",
       "status": "active",
@@ -11,8 +15,8 @@
     {
       "package": "moe.orpu.neomusic",
       "status": "active",
-      "name": "neomusic",
-      "author": "neomusic"
+      "name": "NeoMusic",
+      "author": "OrPudding"
     }
   ]
 }
