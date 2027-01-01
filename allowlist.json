@@ -1,18 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T11:22:53Z",
+  "updated_at": "2027-01-01T12:23:28Z",
   "apps": [
     {
       "package": "com.sxm.kern.skybound",
       "status": "active",
       "name": "云际航线",
       "author": "蜃晞芒"
-    },
-    {
-      "package": "com.sxm.kern.starkeys",
-      "status": "active",
-      "name": "星键",
-      "author": "KernGameStudio"
     },
     {
       "package": "moe.orpu.neomusic",
