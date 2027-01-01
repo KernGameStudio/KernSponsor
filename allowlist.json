@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T18:46:19Z",
+  "updated_at": "2027-01-01T19:00:44Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -12,6 +12,12 @@
       "package": "com.gdqs.alien",
       "status": "active",
       "author": "Roya"
+    },
+    {
+      "package": "com.komoridev.minicraft",
+      "status": "active",
+      "name": "Minicraft",
+      "author": "KomoriDev"
     },
     {
       "package": "com.komoridev.skyherd",
