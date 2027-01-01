@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T14:48:14Z",
+  "updated_at": "2027-01-01T14:53:05Z",
   "apps": [
+    {
+      "package": "com.sxm.kern.dive",
+      "status": "active",
+      "name": "深海突围",
+      "author": "蜃晞芒"
+    },
+    {
+      "package": "com.sxm.kern.skybound",
+      "status": "active",
+      "name": "云际航线",
+      "author": "蜃晞芒"
+    },
     {
       "package": "com.test.kernvampire",
       "status": "active",
