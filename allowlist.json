@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T10:21:09Z",
+  "updated_at": "2027-01-01T10:33:08Z",
   "apps": [
     {
       "package": "com.sxm.kern.starkeys",
@@ -10,7 +10,8 @@
     },
     {
       "package": "moe.orpu.neomusic",
-      "status": "active"
+      "status": "active",
+      "author": "Orpudding"
     }
   ]
 }
