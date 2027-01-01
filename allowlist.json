@@ -1,28 +1,5 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T13:31:29Z",
-  "apps": [
-    {
-      "package": "com.sixseven.star",
-      "status": "active",
-      "name": "67",
-      "author": "OrPudding"
-    },
-    {
-      "package": "com.sxm.kern.dive",
-      "status": "active"
-    },
-    {
-      "package": "com.sxm.kern.skybound",
-      "status": "active",
-      "name": "云际航线",
-      "author": "蜃晞芒"
-    },
-    {
-      "package": "moe.orpu.neomusic",
-      "status": "active",
-      "name": "NeoMusic",
-      "author": "OrPudding"
-    }
-  ]
+  "updated_at": "2027-01-01T14:12:30Z",
+  "apps": []
 }
