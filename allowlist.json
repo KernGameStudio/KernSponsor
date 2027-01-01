@@ -1,12 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T08:34:02Z",
+  "updated_at": "2027-01-01T10:21:09Z",
   "apps": [
     {
       "package": "com.sxm.kern.starkeys",
       "status": "active",
       "name": "星键",
       "author": "KernGameStudio"
+    },
+    {
+      "package": "moe.orpu.neomusic",
+      "status": "active"
     }
   ]
 }
