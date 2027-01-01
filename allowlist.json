@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T17:21:26Z",
+  "updated_at": "2027-01-01T18:46:19Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -12,6 +12,12 @@
       "package": "com.gdqs.alien",
       "status": "active",
       "author": "Roya"
+    },
+    {
+      "package": "com.komoridev.skyherd",
+      "status": "active",
+      "name": "云野飞骑",
+      "author": "KomoriDev"
     },
     {
       "package": "com.pal.forgetaxkern",
