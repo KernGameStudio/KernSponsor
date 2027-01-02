@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T06:23:08Z",
+  "updated_at": "2027-01-02T06:34:29Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -80,6 +80,14 @@
       "SixOne": true,
       "name": "吸血鬼幸存者",
       "author": "小宇"
+    },
+    {
+      "package": "com.whitebearovo.l4d2",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "l4d2",
+      "author": "是白熊啊"
     }
   ]
 }
