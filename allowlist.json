@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:36:06Z",
+  "updated_at": "2027-01-02T12:56:47Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -25,6 +25,14 @@
       "SixOne": false,
       "name": "雾野余烬",
       "author": "ACDAAB157"
+    },
+    {
+      "package": "com.chihuan.pressstart",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
+      "name": "请按下开始键",
+      "author": "池焕"
     },
     {
       "package": "com.emberwild.trail",
