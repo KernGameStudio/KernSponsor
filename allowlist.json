@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:12:29Z",
+  "updated_at": "2027-01-02T12:36:06Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
       "status": "active",
       "Astrobox": true,
-      "SixOne": true,
+      "SixOne": false,
       "name": "星光咖啡馆与死神之蝶",
       "author": "其核"
     },
