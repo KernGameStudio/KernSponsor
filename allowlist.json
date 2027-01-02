@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T06:34:29Z",
+  "updated_at": "2027-01-02T06:56:54Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -48,6 +48,14 @@
       "SixOne": false,
       "name": "云野飞骑",
       "author": "KomoriDev"
+    },
+    {
+      "package": "com.meihualu.xingfu",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "幸福宅女养成",
+      "author": "best"
     },
     {
       "package": "com.pal.forgetaxkern",
