@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T09:16:21Z",
+  "updated_at": "2027-01-02T12:12:29Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -88,6 +88,14 @@
       "SixOne": true,
       "name": "铸剑纳贡",
       "author": "小宇"
+    },
+    {
+      "package": "com.sakurakilove.shottrick",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "酒鬼女神的酒诡",
+      "author": "朝歌"
     },
     {
       "package": "com.sxm.kern.dive",
