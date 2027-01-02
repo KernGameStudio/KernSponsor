@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T14:24:00Z",
+  "updated_at": "2027-01-02T15:10:16Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -16,6 +16,14 @@
       "Astrobox": false,
       "SixOne": true,
       "name": "星光咖啡馆与死神之蝶",
+      "author": "其核"
+    },
+    {
+      "package": "cn.qihe.miside",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
+      "name": "米塔",
       "author": "其核"
     },
     {
