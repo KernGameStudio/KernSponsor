@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T09:12:51Z",
+  "updated_at": "2027-01-02T09:16:21Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -72,6 +72,14 @@
       "SixOne": false,
       "name": "幸福宅女养成",
       "author": "best"
+    },
+    {
+      "package": "com.openblack.stacklands",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
+      "name": "堆叠大陆",
+      "author": "openblack"
     },
     {
       "package": "com.pal.forgetaxkern",
