@@ -15,6 +15,10 @@ pub enum Status {
 pub struct App {
     pub package: String,
     pub status: Status,
+    #[serde(rename = "Astrobox", default)]
+    pub astrobox: bool,
+    #[serde(rename = "SixOne", default)]
+    pub six_one: bool,
     #[serde(
         default,
         skip_serializing_if = "Option::is_none",

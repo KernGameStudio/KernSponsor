@@ -8,6 +8,7 @@ typedef struct {
     const char *package;
     KernStatus status;
     const char *name, *author, *revoked_at, *note;
+    bool astrobox, six_one;
 } KernApp;
 
 typedef struct {

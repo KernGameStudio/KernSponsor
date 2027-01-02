@@ -1,57 +1,75 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T02:22:43Z",
+  "updated_at": "2027-01-02T03:10:11Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "星光咖啡馆与死神之蝶",
       "author": "其核"
     },
     {
       "package": "cn.qihe.cafestella.sixone",
       "status": "active",
+      "Astrobox": false,
+      "SixOne": true,
       "name": "星光咖啡馆与死神之蝶",
       "author": "其核"
     },
     {
       "package": "com.gdqs.alien",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
       "author": "Roya"
     },
     {
       "package": "com.komoridev.minicraft",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
       "name": "Minicraft",
       "author": "KomoriDev"
     },
     {
       "package": "com.komoridev.skyherd",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
       "name": "云野飞骑",
       "author": "KomoriDev"
     },
     {
       "package": "com.pal.forgetaxkern",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "铸剑纳贡",
       "author": "小宇"
     },
     {
       "package": "com.sxm.kern.dive",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "深海突围",
       "author": "蜃晞芒"
     },
     {
       "package": "com.sxm.kern.skybound",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "云际航线",
       "author": "蜃晞芒"
     },
     {
       "package": "com.test.kernvampire",
       "status": "active",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "吸血鬼幸存者",
       "author": "小宇"
     }

@@ -26,10 +26,12 @@ AstroBox 和 SixOne 从 [allowlist.json](../allowlist.json) 读取 Kern 开发�
   "schema": 1,
   "updated_at": "2027-02-01T00:00:00Z",
   "apps": [
-    {"package": "com.example.game1", "status": "active"},
+    {"package": "com.example.game1", "status": "active", "Astrobox": true, "SixOne": false},
     {
       "package": "com.example.game2",
       "status": "revoked",
+      "Astrobox": true,
+      "SixOne": true,
       "name": "示例游戏",
       "author": "示例作者",
       "revoked_at": "2027-02-01T00:00:00Z",
@@ -40,7 +42,9 @@ AstroBox 和 SixOne 从 [allowlist.json](../allowlist.json) 读取 Kern 开发�
 ```
 
 - 顶层必填 `schema`、`updated_at`、`apps`。当前版本为整数 1，时间使用 UTC，如 `2027-02-01T00:00:00Z`。文件使用 UTF-8，客户端读取上限为 512 KiB。
-- 每条仅 `package` 和 `status` 必填。包名不可重复，最多 255 个 ASCII 字符，每段由英文、数字、下划线或连字符组成，段间用点分隔。
+- 每条包含 `package`、`status`、`Astrobox` 和 `SixOne`。包名不可重复，最多 255 个 ASCII 字符，每段由英文、数字、下划线或连字符组成，段间用点分隔。
+- `Astrobox` 和 `SixOne` 是各平台的登记标记，区分大小写，取 JSON 布尔值 `true` 或 `false`，可同时为真。撤销时保留原登记平台，授权状态以 `status` 为准。
+- JS 使用原字段名，Rust 和 C 使用 `astrobox`、`six_one`。旧文件缺少的标记解析为 `false`，表示未确认登记。现有提审函数仍按包名和授权状态检查。
 - `name`、`author`、`revoked_at` 和 `note` 均为选填字符串。不填写时直接省略字段。名单及历史公开，备注请勿写入个人信息、账单或内部资料。
 - 取消授权时，保留原记录并把 `status` 从 `active` 改为 `revoked`。恢复授权时将原记录改回 `active`。每次发布均更新 `updated_at`。
 

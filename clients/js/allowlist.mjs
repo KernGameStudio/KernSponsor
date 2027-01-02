@@ -1,7 +1,7 @@
 const endpoint = 'https://api.github.com/repos/KernGameStudio/KernSponsor/contents/allowlist.json?ref=main';
 const limit = 512 * 1024;
 
-/** @typedef {{package:string,status:'active'|'revoked',name?:string,author?:string,revoked_at?:string,note?:string}} App */
+/** @typedef {{package:string,status:'active'|'revoked',Astrobox:boolean,SixOne:boolean,name?:string,author?:string,revoked_at?:string,note?:string}} App */
 /** @typedef {{schema:1,updated_at:string,apps:App[]}} Allowlist */
 
 function timestamp(s) {
@@ -21,6 +21,10 @@ export function parseAllowlist(text) {
     if (typeof pkg !== 'string' || !/^[a-zA-Z0-9_-]+(?:\.[a-zA-Z0-9_-]+)*$/.test(pkg) ||
         pkg.length > 255 || seen.has(pkg)) throw Error('包名无效或重复');
     if (!['active','revoked'].includes(item.status)) throw Error('授权状态无效');
+    for (const key of ['Astrobox','SixOne']) {
+      if (!Object.hasOwn(item, key)) item[key] = false;
+      if (typeof item[key] !== 'boolean') throw Error('上架平台字段无效：' + key);
+    }
     for (const key of ['name','author','note']) {
       if (key in item && (typeof item[key] !== 'string' || /[\ud800-\udfff]|\x00/u.test(item[key])))
         throw Error('选填字段无效：' + key);

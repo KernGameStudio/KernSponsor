@@ -58,6 +58,11 @@ static int read_app(json_t *item, json_t *seen, KernApp *out) {
     if (!strcmp(status, "active")) out->status = KERN_ACTIVE;
     else if (!strcmp(status, "revoked")) out->status = KERN_REVOKED;
     else return 0;
+    json_t *astrobox = json_object_get(item, "Astrobox");
+    json_t *six_one = json_object_get(item, "SixOne");
+    if ((astrobox && !json_is_boolean(astrobox)) || (six_one && !json_is_boolean(six_one))) return 0;
+    out->astrobox = json_is_true(astrobox);
+    out->six_one = json_is_true(six_one);
     return optional(item, "name", &out->name) && optional(item, "author", &out->author) &&
         optional(item, "note", &out->note) && optional(item, "revoked_at", &out->revoked_at) &&
         (!out->revoked_at || timestamp(out->revoked_at));
