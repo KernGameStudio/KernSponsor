@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T08:07:40Z",
+  "updated_at": "2027-01-02T09:12:51Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -17,6 +17,14 @@
       "SixOne": true,
       "name": "星光咖啡馆与死神之蝶",
       "author": "其核"
+    },
+    {
+      "package": "com.acd.mistwild",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "雾野余烬",
+      "author": "ACDAAB157"
     },
     {
       "package": "com.emberwild.trail",
