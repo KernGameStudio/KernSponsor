@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T03:10:11Z",
+  "updated_at": "2027-01-02T04:40:55Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -17,6 +17,14 @@
       "SixOne": true,
       "name": "星光咖啡馆与死神之蝶",
       "author": "其核"
+    },
+    {
+      "package": "com.emberwild.trail",
+      "status": "active",
+      "Astrobox": false,
+      "SixOne": true,
+      "name": "荒野余烬",
+      "author": "克莱恩"
     },
     {
       "package": "com.gdqs.alien",
