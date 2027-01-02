@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:56:47Z",
+  "updated_at": "2027-01-02T14:24:00Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -33,6 +33,14 @@
       "SixOne": true,
       "name": "请按下开始键",
       "author": "池焕"
+    },
+    {
+      "package": "com.dragon111.nzcp2",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "逆转裁判2",
+      "author": "dragon111"
     },
     {
       "package": "com.emberwild.trail",
