@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T06:56:54Z",
+  "updated_at": "2027-01-02T08:07:40Z",
   "apps": [
     {
       "package": "cn.qihe.cafestella",
@@ -32,6 +32,14 @@
       "Astrobox": true,
       "SixOne": false,
       "author": "Roya"
+    },
+    {
+      "package": "com.jelly.AirplaneBattle",
+      "status": "active",
+      "Astrobox": true,
+      "SixOne": false,
+      "name": "飞机大战",
+      "author": "小果冻的店铺"
     },
     {
       "package": "com.komoridev.minicraft",
